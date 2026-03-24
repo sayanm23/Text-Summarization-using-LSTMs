@@ -1,12 +1,5 @@
 # Abstractive Text Summarization Using LSTMS
 
-## Group - Outliers
-* Naman Manchanda - 231080061
-* Dhruv Aggarwal - 231080033
-* Shantaprasad Kamat - 231080081
-* Nandani Bhattad - 220693
-* Ishi Jain - 220464
-  
 ## Description
 
 In our project, we'll be delving into an intriguing dataset: Amazon Fine Food reviews. Our goal is to leverage the abstraction-based approach we've learned to craft concise summaries that capture the essence of these reviews effectively.
